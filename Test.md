@@ -1,1 +1,1 @@
-Test wiki
+Test wiki new body
